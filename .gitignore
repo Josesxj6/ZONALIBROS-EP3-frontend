@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.pnpm-store/
+server/data/db.json
+.DS_Store
+Thumbs.db
